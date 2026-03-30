@@ -1,0 +1,783 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+        
+        body {
+            background-color: rgb(0, 0, 0);
+            margin: 0;
+            padding-top: 60px;
+            background-image: url('jojoBackground2');
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main#main {
+            margin: auto;
+            gap: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 100%;
+        }
+
+        header#tran {
+            background-color: rgba(0, 0, 0, 1);;
+            width: 100%; 
+            height: 765px; 
+            margin: 0; 
+            margin-top: -21px; 
+            z-index: 10; 
+            position: fixed;
+        }
+
+        header#main {
+            background-color: var(--color1);
+            width: 70%;
+            color: aliceblue;
+            height: 60px;
+            z-index: 1000;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 21px;
+            border-radius: 5px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+        }
+
+        #logo {
+            text-align: left;
+            font-size: 40px;
+            font-family: "8bitOperatorPlus-Bold";
+            display: block;
+            left: 29px;
+            position: relative;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-family: "Pixelify Sans", sans-serif;
+            margin-top: 4px;
+        }
+
+        #MangaVols {
+            background-color: #000000;
+            background-position: center;
+            text-align: center;
+            width: 450px;
+            height: 1130px;
+            position: relative;
+            padding-top: 0px;
+            max-width: 100%;
+            border: 4px solid rgb(255, 255, 255);
+            margin: auto;
+            font-weight: bold;
+        }
+
+        #MangaVols img {
+            max-height: 400px;
+            width: auto;
+            margin: 0 auto;
+            max-width: 100%;
+            position: relative;
+            display: block;
+            margin-top: 20px;
+        }
+
+        #MangaVols p {
+            color: rgb(255, 255, 255);
+            font-size: 60px;
+            top: 0px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            position: relative;
+            display: block;
+            width: auto;
+            margin: 0 auto;
+            background-color: #1b1b1b00;
+            height: 70px;
+            background-position: relative;
+            border-radius: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        .chapters {
+            background-color: #30303000;
+            width: 70%;
+            border-radius: 10px;
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        .chapters a {
+            font-size: 30px;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            font-family: OCR A Std, monospace;
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            font-family: "Pixelify Sans", sans-serif;
+            letter-spacing: 4px;
+            background-color: #303030;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .chapters > a:hover {
+            background-color: aliceblue;
+            color: black;
+        }
+        
+
+        footer#main {
+            background-color: var(--color1);
+            width: 90%;
+            height: 80px;
+            color: aliceblue;
+            position: relative;
+            margin-top: 50px;
+            font-family: "Pixelify Sans", sans-serif;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 20px;
+            text-align: center;
+            border-radius: 9px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+        }
+
+        footer#main > span > p {
+            font-size: 20px;
+            margin-top: 25px;
+        }
+
+        aside#main {
+            background-color: rgb(0, 0, 0);
+            color: white;
+            width: 370px;
+            height: auto;
+            border: 3px, solid, white;
+            margin-top: 15px;
+            position: relative;
+            font-size: 15px;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        aside#main > section > p {
+            font-size: 23px;
+            color: aliceblue;
+            text-align: center;
+            margin-left: 10px;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        aside#main > section > h2 {
+            text-align: center;
+            font-size: 35px;
+        }
+
+        aside#main2 {
+            background-color: rgb(0, 0, 0);
+            color: white;
+            text-align: center;
+            width: 370px;
+            height: 200px;
+            border: 3px, solid, white;
+            margin-top: 30px;
+            position: relative;
+            font-size: 15px;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        aside#main2 p {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        #allvols {
+            background-color: rgb(0, 0, 0);
+            width: 240px;
+            height: 30px;
+            text-align: center;
+            border-radius: 4px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 25px;
+            color: rgb(255, 255, 255);
+            margin-top: 20px;
+            letter-spacing: 5px;
+        }
+
+        #vol1, #vol2, #vol3 {
+            color: rgb(0, 0, 0);
+            border: 1px, solid, black;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 20px;
+            background-color: rgb(255, 255, 255);
+        }
+
+        #allvols {
+            margin-top: 10px;
+            width: 200px;
+            height: 30px;
+            border-radius: 4px;
+        }
+
+        nav {
+            background-color: #0f0f0f;
+            height: 38px;
+            max-width: 90%;
+            margin-left: 15%;
+            margin-bottom: 27px;
+            margin-right: 15%;
+            border-radius: 4px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+            font-weight: bold;
+        }
+        
+        nav > span > a:hover {
+            background-color: white;
+            color: #000000;
+        }
+
+        nav > span > a {
+            text-decoration: none;
+            color: aliceblue;
+            padding: 0px 15px 8px 15px;
+            font-size: 25px;
+            text-align: center;
+            background-color: #1b1b1b;
+            top: 30px;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        #afirst > a {
+            border-radius: 4px 0px 0px 4px;
+        }
+
+        #mainabout {
+            background-color: #000000;
+            width: 60%;
+            height: auto;
+            margin-right: auto;
+            margin-left: auto;
+            border: 3px solid white;
+            position: relative;
+            padding: 10px;
+        }
+
+        #mainabout > div > h2 {
+            color: white;
+            text-align: justify;
+            margin-left: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 27px;
+        }
+
+        #mainabout > div > p {
+            color: white;
+            text-align: justify;
+            margin-left: 10px;
+            margin-right: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 23px;
+        }
+
+        #maincredits {
+            background-color: #000000;
+            width: 60%;
+            height: auto;
+            margin-right: auto;
+            margin-left: auto;
+            border: 3px solid white;
+        }
+
+        #maincredits > div > h2 {
+            color: white;
+            text-align: justify;
+            margin-left: 10px;
+            margin-right: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 40px;
+        }
+
+        #maincredits div > ul > li {
+            color: white;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 30px;
+            margin-left: 5px;
+            margin-right: 5px;
+        }
+
+        #imgman {
+            max-height: 0px;
+            max-width: 240px;
+            margin-left: auto;
+            z-index: 14;
+        }
+
+        #imgcool {
+            max-height: 200px;
+            max-width: 284px;
+        }
+
+        ::selection {
+            color: rgb(177, 177, 177);
+        }
+
+        :root {
+            --color1: #1b1b1b;
+        }
+
+        body::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        body::-webkit-scrollbar{
+            background-color: #fff8f8;
+            width: 10px;
+        }
+
+        body::-webkit-scrollbar-track {
+            background: rgb(31, 31, 31);
+       }
+
+        body::-webkit-scrollbar-thumb {
+            background-color: rgb(255, 255, 255);
+            height: 5px;
+        }
+
+@media screen and (max-width: 854px) {
+
+        body {
+            background-color: rgb(0, 0, 0);
+            margin: 0;
+            padding-top: 60px;
+            /*background-image: url('background-true.png');*/
+        }
+
+        main#main {
+            margin: auto;
+        }
+
+        header#tran {
+            background-color: rgba(0, 0, 0, 1);;
+            width: 100%; 
+            height: 765px; 
+            margin: 0; 
+            margin-top: -21px; 
+            z-index: 10; 
+            position: fixed;
+        }
+
+        header#main {
+            background-color: #1b1b1b;
+            width: 70%;
+            color: aliceblue;
+            height: 60px;
+            z-index: 1000;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 25px;
+            border-radius: 5px;
+        }
+
+        #logo {
+            text-align: left;
+            font-size: 40px;
+            font-family: "8bitOperatorPlus-Bold";
+            display: block;
+            left: 29px;
+            position: relative;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-family: "Pixelify Sans", sans-serif;
+            margin-top: 4px;
+        }
+
+        #MangaVols {
+            background-color: #000000;
+            background-position: center;
+            text-align: center;
+            width: 450px;
+            height: 1250px;
+            position: relative;
+            padding-top: 0px;
+            max-width: 100%;
+            border: 4px solid rgb(255, 255, 255);
+            margin: auto;
+        }
+
+        #MangaVols img {
+            max-height: 400px;
+            width: auto;
+            margin: 0 auto;
+            max-width: 100%;
+            position: relative;
+            display: block;
+            margin-top: 20px;
+        }
+
+        #MangaVols p {
+            color: rgb(255, 255, 255);
+            font-size: 60px;
+            top: 0px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            position: relative;
+            display: block;
+            width: auto;
+            margin: 0 auto;
+            background-color: #1b1b1b00;
+            height: 70px;
+            background-position: relative;
+            border-radius: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+
+        }
+        .chapters {
+            background-color: #303030;
+            width: 70%;
+            border-radius: 30px;
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        .chapters a {
+            font-size: 40px;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            font-family: OCR A Std, monospace;
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        footer#main {
+            background-color: #1b1b1b;
+            width: 90%;
+            height: 80px;
+            color: aliceblue;
+            position: relative;
+            margin-top: 50px;
+            font-family: "Pixelify Sans", sans-serif;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 20px;
+            border-radius: 9px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+        }
+
+        footer#main > span > p {
+            text-align: center;
+            font-size: 25px;
+            margin-top: 14px;
+        }
+
+        aside#main {
+            background-color: rgb(0, 0, 0);
+            color: white;
+            width: 370px;
+            height: 330px;
+            border: 3px, solid, white;
+            position: relative;
+            margin-top: 15px;
+            font-size: 15px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        aside#main > section > p {
+            font-size: 23px;
+            color: aliceblue;
+            text-align: center;
+        }
+
+        aside#main > section > h2 {
+            text-align: center;
+        }
+
+        aside#main2 {
+            background-color: rgb(0, 0, 0);
+            color: white;
+            text-align: center;
+            width: 370px;
+            height: 200px;
+            border: 3px, solid, white;
+            margin-top: 30px;
+            position: relative;
+            font-size: 15px;
+            max-width: 100%;
+        }
+
+        aside#main2 p {
+            font-size: 23px;
+        }
+        
+        #divsmains {
+            margin: auto;
+            position: relative;
+            max-width: 100%;
+        }
+
+        nav {
+            background-color: #0f0f0f;
+            height: 38px;
+            max-width: 90%;
+            margin-left: 15%;
+            margin-bottom: 77px;
+            margin-right: 15%;
+            border-radius: 4px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+        }
+
+        nav > span > a:hover {
+            background-color: white;
+            color: #000000;
+        }
+
+        nav > span > a {
+            text-decoration: none;
+            color: aliceblue;
+            padding: 0px 15px 8px 15px;
+            font-size: 25px;
+            text-align: center;
+            background-color: #1b1b1b;
+            top: 0px;
+            position: relative;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        #thatone {
+            top: 0px;
+        }
+
+        #thattwo {
+        top: 17px;
+        }
+}
+
+@media screen and (max-width: 697px) {
+    #thatone {
+        top: 17px;
+    }
+
+    #thattwo {
+        top: 17px;
+    }
+}
+
+@media screen and (max-width: 512px) {
+        header#main {
+            background-color: var(--color1);
+            color: aliceblue;
+            width: 90%;
+            height: 60px;
+            z-index: 1000;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 25px;
+            border-radius: 5px;
+        }
+
+        #logo {
+            text-align: left;
+            font-size: 35px;
+            font-family: "8bitOperatorPlus-Bold";
+            display: block;
+            position: relative;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-family: "Pixelify Sans", sans-serif;
+            margin-top: 8px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        #MangaVols p {
+            color: rgb(255, 255, 255);
+            font-size: 40px;
+            top: 24px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            position: relative;
+            display: block;
+            width: auto;
+            margin: 0 auto;
+            background-color: #1b1b1b00;
+            height: 70px;
+            background-position: relative;
+            border-radius: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        .chapters {
+            background-color: #303030;
+            width: 90%;
+            border-radius: 10px;
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        nav {
+            background-color: #0f0f0f;
+            height: 38px;
+            max-width: 95%;
+            margin-left: 2%;
+            margin-bottom: 80px;
+            margin-right: -2%;
+            border-radius: 4px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+        }
+
+        nav > span > a:hover {
+            background-color: white;
+            color: #000000;
+        }
+
+        nav > span > a {
+            text-decoration: none;
+            color: aliceblue;
+            padding: 0px 15px 8px 15px;
+            font-size: 25px;
+            text-align: center;
+            background-color: var(--color1);
+            top: 0px;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        footer#main {
+            background-color: var(--color1);
+            width: 90%;
+            height: 80px;
+            color: aliceblue;
+            position: relative;
+            margin-top: 50px;
+            font-family: "Pixelify Sans", sans-serif;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 20px;
+            text-align: center;
+            border-radius: 9px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+        }
+
+        footer#main > span > p {
+            text-align: center;
+            font-size: 22px;
+            margin-top: 14px;
+            position: absolute;
+        }
+
+        #mainabout > div > h2 {
+            color: white;
+            text-align: justify;
+            margin-left: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 23px;
+        }
+
+        #mainabout > div > p {
+            color: white;
+            text-align: justify;
+            margin-left: 10px;
+            margin-right: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 19px;
+        }
+
+        #mainabout {
+            background-color: #000000;
+            width: 80%;
+            height: auto;
+            margin-right: auto;
+            margin-left: auto;
+            border: 3px solid white;
+            position: relative;
+            padding: 10px;
+        }
+
+        #maincredits {
+            background-color: #000000;
+            width: 80%;
+            height: auto;
+            margin-right: auto;
+            margin-left: auto;
+            border: 3px solid white;
+        }
+}
+
+@media screen and (max-width: 375px) {
+
+        nav {
+            background-color: #0f0f0f;
+            height: 38px;
+            max-width: 90%;
+            max-width: 90%;
+            margin-left: 5%;
+            margin-bottom: 70px;
+            border-radius: 4px;
+            box-shadow: 7px 5px 1px 0px #0a0a0a;
+        }
+
+        nav > span > a {
+            text-decoration: none;
+            color: aliceblue;
+            padding: 0px 15px 8px 15px;
+            font-size: 20px;
+            text-align: center;
+            background-color: var(--color1);
+            top: 0px;
+            position: relative;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        header#main {
+            background-color: var(--color1);
+            color: aliceblue;
+            width: 90%;
+            height: 60px;
+            z-index: 1000;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        #mainabout {
+            background-color: #000000;
+            width: 80%;
+            height: auto;
+            margin-right: auto;
+            margin-left: auto;
+            border: 3px solid white;
+            position: relative;
+            padding: 10px;
+        }
+
+        #mainabout > div > h2 {
+            color: white;
+            text-align: justify;
+            margin-left: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 20px;
+        }
+
+        #mainabout > div > p {
+            color: white;
+            text-align: justify;
+            margin-left: 10px;
+            margin-right: 10px;
+            font-family: "Pixelify Sans", sans-serif;
+            font-size: 16px;
+        }
+}
